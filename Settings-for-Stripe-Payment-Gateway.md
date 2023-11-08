@@ -12,8 +12,9 @@ If you want to charge all fees to your customer you need the following settings:
 
 #### Example:
 
-Total cart value without fees would be 500,00.
+Values might differ depending on tax settings.
 
+Total cart value without fees would be 500,00.
 Using the settings above the total cart value including fees will be 509.21.
 
 509.21 => 1.75% = 8,91 + 0.30 fixed = 9,21 fee you are charged by stripe => you get paid 500,00 by Stripe
